@@ -6,4 +6,4 @@ There are many things to do, for both business feature and the architecture refa
 2) ODBC impl for MySQL.
 ### Architecture Refactor:
 1) The DataCom framework for protocols.
-2) Use SOA concepts for the system architecture, well, this is a big change from the high level view.
+2) Use SOA concepts for the system architecture design, I will implement a service framework, consequently I will divide some components to an independent service in concept, like HTTP, MQTT, DataBase, etc. Absolutely this is a big/challenge change from the high level view. 
